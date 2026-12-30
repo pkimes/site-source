@@ -6,9 +6,8 @@ weight: 1
 
 ---
 
-* [**Genentech, Inc.**](https://www.gene.com/) <span style="float:right">**South San Francisco, CA**</span>
-  * _Principal Statistical Scientist_ <span style="float:right">October 2022 - Present</span>
-  * _Senior Statistical Scientist_ <span style="float:right">November 2020 - September 2022</span>
+* [**Revolution Medicines**](https://www.revmed.com/) <span style="float:right">**Redwood City, CA**</span>
+  * _Director, Biostatistics_ <span style="float:right">August 2026 - Present</span>
   
 ---
 
@@ -23,6 +22,10 @@ weight: 1
   
 #### Prior Work
 
+* **Principal Statistical Scientist** <span style="float:right">**October 2022 - June 2026**</span>
+  * [_Genentech, Inc._](https://www.gene.com/) <span style="float:right">South San Francisco, CA</span>
+* **Senior Statistical Scientist** <span style="float:right">**November 2020 - September 2022**</span>
+  * [_Genentech, Inc._](https://www.gene.com/) <span style="float:right">South San Francisco, CA</span>
 * **Postdoctoral Fellow, Data Sciences** <span style="float:right">**June 2017 - October 2020**</span>
   * [_Dana-Farber Cancer Institute_](https://ds.dfci.harvard.edu/) <span style="float:right">Boston, MA</span><!--  * [_Biostatistics, Harvard T.H. Chan School of Public Health_](https://www.hsph.harvard.edu/biostatistics/) -->
   * Mentor: [Rafael Irizarry](http://rafalab.org)
