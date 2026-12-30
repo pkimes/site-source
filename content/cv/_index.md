@@ -39,8 +39,7 @@ weight: 1
 \*: _joint first author._  
 &dagger;: _as TCGA Research Network._  
 
-* Schröfelbauer B, Kimes PK, Hauke P, Reid CE, Shao K, Hill SJ, Irizarry R, Hahn WC. (2023). [Discovery of antibodies and cognate surface targets for ovarian cancer by surface profiling.](https://www.pnas.org/doi/abs/10.1073/pnas.2206751120) _Proceedings of the National Academy of Sciences_.
-Korthauer K\*, **Kimes PK\***, Duvallet C, Reyes A, Subramanian A, Teng M, Shukla C, Alm EJ and Hicks SC. (2019). [A practical guide to methods controlling false discoveries in computational biology.](https://doi.org/10.1186/s13059-019-1716-1) _Genome Biology_.
+* Schröfelbauer B, **Kimes PK**, Hauke P, Reid CE, Shao K, Hill SJ, Irizarry R, Hahn WC. (2023). [Discovery of antibodies and cognate surface targets for ovarian cancer by surface profiling.](https://www.pnas.org/doi/abs/10.1073/pnas.2206751120) _Proceedings of the National Academy of Sciences_.
 * Korthauer K\*, **Kimes PK\***, Duvallet C, Reyes A, Subramanian A, Teng M, Shukla C, Alm EJ and Hicks SC. (2019). [A practical guide to methods controlling false discoveries in computational biology.](https://doi.org/10.1186/s13059-019-1716-1) _Genome Biology_.
 * **Kimes PK\*** and Reyes A\*. (2018). [Reproducible and replicable comparisons using SummarizedBenchmark.](https://www.ncbi.nlm.nih.gov/pubmed/30016409) _Bioinformatics_. 
 * VanDussen KL, Stojmirović A, Li K, Liu TC, **Kimes PK**, Muegge BD, Simpson KF, Ciorba MA, Perrigoue JG, Friedman JR, Towne JE, Head RD, Stappenbeck TS. (2018). [Abnormal small intestinal epithelial microvilli in patients with Crohn's disease.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6378688/) _Gastroenterology_.
