@@ -11,20 +11,9 @@ weight: 1
   
 ---
 
-#### Education
-
-* **Ph.D. in Statistics** <span style="float:right">**August 2015**</span>
-  * [_University of North Carolina at Chapel Hill_](http://unc.edu) <span style="float:right">Chapel Hill, NC</span>
-  * Advisors: [Yufeng Liu](http://yfliu.web.unc.edu/), [J. S. Marron](http://marron.web.unc.edu/), [D. Neil Hayes](https://hayeslab.lab.uthsc.edu/)
-* **B.A. in Mathematics** <span style="float:right">**May 2009**</span>
-  * [_Pomona College_](http://pomona.edu) <span style="float:right">Claremont, CA</span>
-  * Advisor: [Jo Hardin](https://research.pomona.edu/johardin/)
-  
 #### Prior Work
 
-* **Principal Statistical Scientist** <span style="float:right">**October 2022 - June 2026**</span>
-  * [_Genentech, Inc._](https://www.gene.com/) <span style="float:right">South San Francisco, CA</span>
-* **Senior Statistical Scientist** <span style="float:right">**November 2020 - September 2022**</span>
+* **Senior/Principal Statistical Scientist** <span style="float:right">**November 2020 - June 2026**</span>
   * [_Genentech, Inc._](https://www.gene.com/) <span style="float:right">South San Francisco, CA</span>
 * **Postdoctoral Fellow, Data Sciences** <span style="float:right">**June 2017 - October 2020**</span>
   * [_Dana-Farber Cancer Institute_](https://ds.dfci.harvard.edu/) <span style="float:right">Boston, MA</span><!--  * [_Biostatistics, Harvard T.H. Chan School of Public Health_](https://www.hsph.harvard.edu/biostatistics/) -->
@@ -36,6 +25,15 @@ weight: 1
 * **Network Pharmacology Intern** <span style="float:right">**June 2014 - August 2014**</span>
   * _Janssen Research \& Development (Johnson \& Johnson)_ <span style="float:right">Spring House, PA</span>
 
+#### Education
+
+* **Ph.D. in Statistics** <span style="float:right">**August 2015**</span>
+  * [_University of North Carolina at Chapel Hill_](http://unc.edu) <span style="float:right">Chapel Hill, NC</span>
+  * Advisors: [Yufeng Liu](http://yfliu.web.unc.edu/), [J. S. Marron](http://marron.web.unc.edu/), [D. Neil Hayes](https://hayeslab.lab.uthsc.edu/)
+* **B.A. in Mathematics** <span style="float:right">**May 2009**</span>
+  * [_Pomona College_](http://pomona.edu) <span style="float:right">Claremont, CA</span>
+  * Advisor: [Jo Hardin](https://research.pomona.edu/johardin/)
+  
 #### Publications
 
 [Google Scholar](https://scholar.google.com/citations?user=UBYy1J0AAAAJ&view_op=list_works&sortby=pubdate) _for complete list._  
